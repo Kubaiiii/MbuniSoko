@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#5D95CA"
+    tools:context=".MainActivity">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📖AnimeWorld🌎"
+        android:textSize="50sp"
+        android:textColor="#000000"
+        android:textAlignment="center"
+        android:fontFamily="cursive"/>
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="👤Signup"
+        android:textSize="20dp"
+        android:id="@+id/signup"
+        android:backgroundTint="#081238"
+        android:layout_marginTop="20dp"/>
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="👤Signin"
+        android:textSize="20dp"
+        android:id="@+id/signin"
+        android:backgroundTint="#081238"
+        android:layout_marginTop="20dp"/>
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="About Us"
+        android:id="@+id/about"
+        android:backgroundTint="#000000"/>
+<!--    search goes here -->
+<EditText
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="🔎     Search products"
+    android:textColorHint="#000000"
+    android:background="@drawable/editshape"/>
+<!--    progress bar goes here -->
+    <ProgressBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/progressbar"/>
+<!--    recyclerview goes here -->
+<androidx.recyclerview.widget.RecyclerView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/recyclerview"
+    tools:listitem="@layout/single_item"/>
+
+
+</LinearLayout>
